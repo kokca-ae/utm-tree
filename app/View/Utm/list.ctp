@@ -1,6 +1,4 @@
 <h1>UTM Статистика</h1>
-<p>Показываем до 20 unique source на страницу.</p>
-
 <?php if (!empty($tree)): ?>
 	<ul>
 		<?php foreach ($tree as $source => $mediums): ?>

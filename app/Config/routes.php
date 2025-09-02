@@ -20,9 +20,10 @@
  * @license       https://opensource.org/licenses/mit-license.php MIT License
  */
 Router::connect(
-	'/statistics/utm/list',
+	'/statistics/utm/list/*',
 	array('controller' => 'utm', 'action' => 'list')
 );
+
 
 /**
  * Here, we are connecting '/' (base path) to controller called 'Pages',
